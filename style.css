@@ -1,0 +1,96 @@
+body{
+background-color: #f0f0f0;
+font-family: Arial;
+}
+
+h1{
+color: darkblue;
+text-align: center;
+}
+
+p{
+font-size: 18px;
+}
+/* ===== Style général ===== */
+body {
+    font-family: Arial, sans-serif;  /* font */
+    background-color: #f9f9f9;       /* background */
+    color: #333;                     /* color */
+    line-height: 1.6;
+    margin: 0;                        /* margin */
+    padding: 0;                       /* padding */
+}
+
+/* ===== Titres ===== */
+h1, h2 {
+    text-align: center;               /* text-align */
+    font-family: 'Georgia', serif;    /* font */
+    color: #2c3e50;                   /* color */
+    margin-top: 20px;                 /* margin */
+}
+
+/* ===== Paragraphes ===== */
+p {
+    margin: 15px 40px;                /* margin */
+    font-size: 16px;                  /* font-size */
+}
+
+/* ===== Images et vidéos ===== */
+img, video {
+    display: block;                   /* display */
+    max-width: 90%;                   /* width */
+    height: auto;                     /* height */
+    margin: 15px auto;                /* margin */
+    border: 3px solid #ccc;           /* border */
+    border-radius: 8px;               /* border-radius */
+}
+
+/* ===== Listes ===== */
+ul, ol {
+    margin: 10px 50px;                /* margin */
+    padding-left: 20px;               /* padding */
+}
+
+/* ===== Tableaux ===== */
+table {
+    width: 80%;                        /* width */
+    margin: 20px auto;
+    border-collapse: collapse;        /* border-collapse */
+}
+
+th, td {
+    border: 1px solid #333;           /* border */
+    padding: 10px;                    /* padding */
+    text-align: left;                 /* text-align */
+    background-color: #ecf0f1;       /* background */
+}
+
+/* ===== Liens ===== */
+a {
+    color: #2980b9;                   /* color */
+    text-decoration: none;            /* text-decoration */
+    font-weight: bold;                /* font-weight */
+}
+
+a:hover {
+    text-decoration: underline;       /* text-decoration */
+}
+
+/* ===== Navigation ===== */
+nav {
+    text-align: center;               /* text-align */
+    margin: 20px 0;                   /* margin */
+}
+
+nav a {
+    margin: 0 10px;                   /* margin */
+}
+
+/* ===== Styles supplémentaires ===== */
+section {
+    padding: 20px;
+    margin-bottom: 50px;
+    background-color: #fff;           /* background */
+    border-radius: 10px;              /* border-radius */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
